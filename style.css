@@ -209,8 +209,8 @@ table.data thead th{background:var(--navy);color:var(--white);font-family:var(--
   body.pc .printable{position:absolute;left:0;top:0;width:100%}
   body.pc .printable .print-btn{display:none}
 }
-/* Phone nav: keep 8 items to two rows at 375 px (Dec 22 2026) */
+/* Phone nav: keep 9 items to two rows at 375 px (Dec 22 2026) */
 @media(max-width:520px){
-  .nav ul{gap:2px 2px}
-  .nav a{padding:6px 8px;font-size:.88rem}
+  .nav ul{gap:2px 0}
+  .nav a{padding:6px 5px;font-size:.84rem}
 }
