@@ -157,3 +157,60 @@ table.fit tbody tr:last-child th,table.fit tbody tr:last-child td{border-bottom:
 .crumbs a{color:#E8EDF5}
 .crumbs [aria-current]{color:var(--yellow)}
 .narrow > ul.links{margin:0 0 1.5em}
+/* Guides (Dec 22 2026) */
+.guide{max-width:760px}
+.guide h2{margin-top:1.6em}
+.guide h3{margin-top:1.2em}
+.guide ul,.guide ol{padding-left:1.3em;margin:0 0 1em}
+.guide li{margin-bottom:6px}
+.byline{color:var(--muted);font-size:.95rem;margin-bottom:1.4em}
+.callout{background:var(--cream);border-left:6px solid var(--yellow);border-radius:10px;padding:16px 18px;margin:0 0 1.4em}
+.callout p:last-child{margin-bottom:0}
+.toc{background:var(--soft);border-radius:12px;padding:16px 20px;margin:0 0 1.6em}
+.toc h2{font-size:1.1rem;margin:0 0 .5em}
+.toc ol{margin:0;padding-left:1.3em}
+.toc li{margin-bottom:4px}
+.example{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0 0 14px}
+.example p{margin:0 0 .5em}
+.example p:last-child{margin-bottom:0}
+.example .lbl{font-weight:600;color:var(--navy)}
+.printable{border:2px dashed var(--navy);border-radius:var(--radius);padding:22px 24px;margin:1.2em 0;background:var(--white)}
+.printable h2{margin-top:0}
+.boxes{list-style:none;padding:0 !important;margin:0 0 1em}
+.boxes li{position:relative;padding-left:36px;margin:0 0 12px}
+.boxes li::before{content:"";position:absolute;left:0;top:2px;width:22px;height:22px;border:2px solid var(--navy);border-radius:4px;background:var(--white)}
+.print-btn{font-size:.95rem;padding:8px 18px;cursor:pointer}
+.faq h3{font-size:1.1rem;margin:1.2em 0 .35em}
+.sources{font-size:.92rem;color:var(--muted)}
+.sources li{word-break:break-word}
+table.data{width:100%;border-collapse:collapse;font-size:.95rem;margin:0 0 1.2em}
+table.data th,table.data td{text-align:left;vertical-align:top;padding:10px 12px;border:1px solid var(--line)}
+table.data thead th{background:var(--navy);color:var(--white);font-family:var(--head)}
+@media(max-width:640px){
+  table.data,table.data tbody,table.data tr,table.data th,table.data td{display:block;width:100%}
+  table.data thead{position:absolute;left:-9999px}
+  table.data tr{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;padding:4px 0}
+  table.data td,table.data th{border:none;padding:5px 12px}
+  table.data td::before{content:attr(data-label);display:block;font-weight:600;color:var(--navy);font-size:.85rem}
+}
+.book{display:grid;gap:22px;grid-template-columns:1fr;align-items:start}
+@media(min-width:700px){.book{grid-template-columns:220px 1fr}}
+.book img{border-radius:10px;border:1px solid var(--line);max-width:220px}
+@media print{
+  .site-header,.site-footer,.hero,.no-print,.skip{display:none !important}
+  section{padding:0}
+  .printable{border:none;padding:0}
+  body{font-size:12pt}
+  a{color:#000;text-decoration:none}
+}
+@media print{
+  body.pc *{visibility:hidden}
+  body.pc .printable,body.pc .printable *{visibility:visible}
+  body.pc .printable{position:absolute;left:0;top:0;width:100%}
+  body.pc .printable .print-btn{display:none}
+}
+/* Phone nav: keep 8 items to two rows at 375 px (Dec 22 2026) */
+@media(max-width:520px){
+  .nav ul{gap:2px 2px}
+  .nav a{padding:6px 8px;font-size:.88rem}
+}
