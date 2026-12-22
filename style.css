@@ -149,3 +149,11 @@ table.fit tbody tr:last-child th,table.fit tbody tr:last-child td{border-bottom:
 /* Get Ready with Teddy */
 .teddy{align-items:center}
 .teddy-img{width:100%;border-radius:var(--radius)}
+/* breadcrumbs (inside the navy hero) */
+.crumbs{font-size:.9rem;margin:0 0 14px}
+.crumbs ol{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 8px}
+.crumbs li{white-space:nowrap}
+.crumbs li:not(:last-child)::after{content:"/";margin-left:8px;color:#AFC0D8}
+.crumbs a{color:#E8EDF5}
+.crumbs [aria-current]{color:var(--yellow)}
+.narrow > ul.links{margin:0 0 1.5em}
