@@ -1,23 +1,23 @@
 /* IEP Goal Bank pages. Loads after style.css. */
-.gb-note{background:var(--cream);border-left:6px solid var(--yellow);border-radius:10px;padding:14px 16px;font-size:.98rem}
+.gb-note{background:var(--stone);border-left:3px solid var(--leaf);border-radius:0 10px 10px 0;padding:16px 18px;font-size:.98rem}
 .gb-top{padding-bottom:10px}
 .gb-tools{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
 .gb-tools .btn,.print-btn{cursor:pointer;font-size:1rem;padding:10px 20px}
 .gb-back{font-weight:600}
 .gb-level{padding:26px 0}
 .gb-level h2{scroll-margin-top:12px}
-.goal{position:relative;background:var(--white);border:1px solid var(--line);border-left:6px solid var(--navy);border-radius:12px;padding:16px 18px 14px;margin:0 0 14px}
-.goal-text{font-size:1.04rem;margin:0 0 8px;color:var(--text)}
+.goal{position:relative;background:#fff;border:1px solid var(--rule);border-left:3px solid var(--leaf);border-radius:4px 12px 12px 4px;padding:18px 20px 16px;margin:0 0 14px}
+.goal-text{font-family:var(--serif);font-size:1.12rem;line-height:1.5;margin:0 0 8px;color:var(--ink)}
 .goal-measure{font-size:.93rem;color:var(--muted);margin:0 0 10px}
-.copy{font:600 .9rem var(--body);color:var(--navy);background:var(--yellow);border:2px solid var(--yellow);border-radius:999px;padding:6px 14px;cursor:pointer}
-.copy:hover{background:#FFE58F}
+.copy{font:600 .9rem var(--sans);color:#fff;background:var(--leaf);border:1px solid var(--leaf);border-radius:999px;padding:7px 16px;cursor:pointer}
+.copy:hover{background:#276A4D}
 .gb-res{list-style:none;padding:0;margin:0 0 1.4em;display:flex;flex-direction:column;gap:10px}
-.gb-res li{background:var(--soft);border-radius:10px;padding:10px 14px}
+.gb-res li{background:var(--stone);border-radius:10px;padding:12px 16px}
 .gb-res a{font-weight:600}
 .gb-kind{display:inline-block;font-size:.8rem;color:var(--muted);margin-left:6px}
 .gb-faq h3{margin-top:1.2em}
 .gb-author{font-size:.92rem;color:var(--muted);border-top:1px solid var(--line);padding-top:14px;margin-top:24px}
-.gb-group{margin:28px 0 12px;font-size:1.3rem}
+.gb-group{margin:32px 0 14px;font-size:1.35rem}
 .gb-example{font-size:1.05rem;margin:0}
 .gb-buy h3{margin-top:1.2em}
 @media(max-width:520px){
@@ -42,8 +42,8 @@
   a{color:#000;text-decoration:none}
 }
 .gb-top .box,.narrow > .box,.narrow > .table-wrap{margin:0 0 1.2em}
-.card h4{margin:0;font-family:var(--head);font-weight:700;color:var(--navy);font-size:1.06rem;line-height:1.2}
+.card h4{margin:0;font-family:var(--serif);font-weight:600;color:var(--ink);font-size:1.12rem;line-height:1.25}
 .card h4 a{text-decoration:none}
 .card h4 a:hover{text-decoration:underline}
-.copy-status{font-size:.88rem;color:var(--navy);font-weight:600;margin-left:8px}
+.copy-status{font-size:.88rem;color:var(--leaf);font-weight:600;margin-left:8px}
 @media print{.copy-status{display:none}}
